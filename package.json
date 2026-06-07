@@ -1,0 +1,24 @@
+{
+  "name": "iron-ash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IRON & ASH — luxury fitness platform (Expo app + website + admin console)",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "mock-api"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/fix-expo-hoisting.mjs",
+    "api": "npm --workspace mock-api run dev",
+    "web": "npm --workspace apps/mobile run web",
+    "start": "npm --workspace apps/mobile run start",
+    "android": "npm --workspace apps/mobile run android",
+    "gen-api-data": "node scripts/gen-api-data.mjs",
+    "vercel-build": "node scripts/vercel-build.mjs",
+    "typecheck": "npm --workspace apps/mobile run typecheck"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

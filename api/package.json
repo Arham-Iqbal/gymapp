@@ -1,0 +1,8 @@
+{
+  "name": "@iron/api",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@vercel/node": "^3.2.0"
+  }
+}
